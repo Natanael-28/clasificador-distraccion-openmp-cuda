@@ -1,0 +1,80 @@
+# ─── Compilados C / C++ ───────────────────────────────────────────────────────
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.dll
+*.lib
+*.exp
+
+# ─── Compilados CUDA ──────────────────────────────────────────────────────────
+*.cubin
+*.ptx
+*.fatbin
+*.i
+*.ii
+*.gpu
+*.cudafe1.cpp
+*.cudafe1.stub.c
+*.cudafe2.cpp
+
+# ─── Binarios generados por make ──────────────────────────────────────────────
+etapa1_openmp/preprocesar
+etapa2_cuda/clasificar
+etapa3_app/app
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+.venv/
+venv/
+env/
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Datos grandes (imágenes, modelos) ────────────────────────────────────────
+data/raw/
+data/train/
+data/val/
+data/test/
+*.bin
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pt
+*.pth
+
+# ─── Logs y resultados temporales ─────────────────────────────────────────────
+*.log
+*.csv
+*.json
+reporte/*.pdf
+reporte/*.aux
+reporte/*.toc
+reporte/*.out
+reporte/*.log
+
+# ─── IDEs y editores ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── Sistema operativo ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
